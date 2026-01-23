@@ -1,64 +1,221 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A.R Essentials Store</title>
+    <title>A.R TOLUWANI STORE - Quality Home Appliances & Kitchenware</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <!--Header-->
+    <!-- Header & Navigation -->
     <header>
-        <h1>A.R ESSENTIALS STORE</h1>
-        <P>Your One-stop for Home & kitchen Essentials</P>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h1>A.R <span>TOLUWANI</span> STORE</h1>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <!--NAVIGATION-->
-    <nav>
-    <a href="#">Home</a>
-    <a href="#">Products</a> 
-    <a href="#">About</a>
-    <a href="#">contact</a>
-    </nav>
-<!--ABOUT SECION-->
-<section class="about">
-    <h2>About Us</h2>
-    <p>A.R Essentials Store spcializes in home appliances, kitchen utensils, tools, plastic materials & equipments, gas cylinders & materials ,table gas cookers e.t.c</p>
-</section>
-<!-- PRODUCTS SECTION -->
-<section class="Products">
-    <h2>Our Products</h2>
-    <div class="product-grid">
-        <a href="#" class="Product">
-            <img src="Images/appliances.jpg" alt="Home Appliances">
-            <P>Home Appliances</P>
-            </a>
-            <a href="#" class="Product">
-                <img src="Images/utensils.jpg" alt="kitchen utensils">
-                <p>kitchen utensils</p>
-        </a>
-        <a href="#" class="Product">
-            <img src="Images/PLASTICS.jpg" alt="plastic materials & equipments">
-            <p>plastic materials & equipments</p>
-        </a>
-        <a href="#" class="Product">
-            <img src="Images/gas cylinders .jpg" alt="Gas  cylinders">
-            <p>Gas Cylinders</p>
-        </a>
-        <a href="#" class="product">
-            <img src="Images/Table Gas cookers.jpg" alt="Table Gas cookers">
-            <p>Table Gas Cookers</p>
-        </a>
-    </div>
-</section>
-<!-- CONTACT SECTION -->
- <section class="contact">
-    <h2>Contact Us</h2>
-    <p>Phone: 0915-303-0434</p>
-    <p>Location: shop 430, oja-agbe, A.K.L.G, Moniya, Ibadan, Oyo state. </p>
- </section>
- <!-- FOOTER -->
-  <footer>
-    <p>&copy 2026 A.R Essentials Store. All Rights Reserved . </p>
-  </footer>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Quality Home Essentials For Your Everyday Life</h2>
+            <p>Your one-stop shop for premium home appliances, kitchen utensils, plastic materials & equipment, gas
+                cylinders, and table gas cookers in Moniya, Ibadan.</p>
+            <a href="#products" class="btn">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Product Categories</h2>
+            </div>
+
+            <div class="product-categories">
+                <!-- Home Appliances -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/Kitchen appliances.jpg"
+                            alt="Home Appliances - Air fryer, toasters, chargable fans at A.R Toluwani Store">
+                    </div>
+                    <div class="category-content">
+                        <h3>Home Appliances</h3>
+                        <p>Electric blenders, washing machines, Air fryer, electric fans, water heaters, and more
+                            quality appliances for your home.</p>
+                    </div>
+                </div>
+
+                <!-- Kitchen Utensils -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/Kitchen utensils.jpg"
+                            alt="Kitchen Utensils - Pots, pans, cookware sets at A.R Toluwani Store">
+                    </div>
+                    <div class="category-content">
+                        <h3>Kitchen Utensils</h3>
+                        <p>Pots, pans, cutlery, cookware sets, mixing bowls, and all essential tools for your kitchen
+                            needs.</p>
+                    </div>
+                </div>
+
+                <!-- Plastic Materials & Equipment -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/Plastic materials.jpg"
+                            alt="Plastic Materials - Buckets, containers, plastic equipment at A.R Toluwani Store">
+                    </div>
+                    <div class="category-content">
+                        <h3>Plastic Materials & Equipment</h3>
+                        <p>Buckets, containers, storage boxes, chairs, tables, and various plastic equipment for home
+                            and commercial use.</p>
+                    </div>
+                </div>
+
+                <!-- Gas Cylinders & Materials -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/Gas cylinders and accessories.jpg"
+                            alt="Gas Cylinders - Different sizes of gas cylinders and materials at A.R Toluwani Store">
+                    </div>
+                    <div class="category-content">
+                        <h3>Gas Cylinders & Accessories</h3>
+                        <p>Different sizes of gas cylinders, regulators, gas hoses, and all necessary gas installation
+                            materials.</p>
+                    </div>
+                </div>
+
+                <!-- Table Gas Cookers -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/Table Gas cookers.jpg"
+                            alt="Table Gas Cookers - Single and double burner gas cookers at A.R Toluwani Store">
+                    </div>
+                    <div class="category-content">
+                        <h3>Table Gas Cookers</h3>
+                        <p>Single and double burner gas cookers, portable cookers, and all types of table-top cooking
+                            solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Other Essentials -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="images/Home essentials.jpg"
+                            alt="Other Home Essentials - Cleaning supplies, home decor at A.R Toluwani Store">
+                    </div>
+                    <div class="category-content">
+                        <h3>Other Home Essentials</h3>
+                        <p>Cleaning supplies, home decor, electrical accessories, and other daily necessity items for
+                            your household.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Location</h2>
+            </div>
+
+            <div class="location-container">
+                <div class="location-info">
+                    <div class="address">
+                        <h3><i class="fas fa-map-marker-alt"></i> Store Address</h3>
+                        <p><i class="fas fa-store"></i> <strong>Shop No. 430</strong></p>
+                        <p><i class="fas fa-road"></i> Oja-Agbe Market</p>
+                        <p><i class="fas fa-city"></i> A.K.L.G, Moniya</p>
+                        <p><i class="fas fa-map-pin"></i> Ibadan, Oyo State</p>
+                        <p><i class="fas fa-flag"></i> Nigeria</p>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3><i class="fas fa-clock"></i> Business Hours</h3>
+                        <p><strong>Monday - Saturday:</strong> 8:00 AM - 8:00 PM</p>
+                        <p><strong>Sunday:</strong> 10:00 AM - 6:00 PM</p>
+                        <p><i class="fas fa-phone-alt"></i> <strong>Phone:</strong> +234 915 303 0434</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> Afolabiracheal26@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="location-info">
+                    <h3><i class="fas fa-directions"></i> How to Find Us</h3>
+                    <p>We are located at Shop No. 430 in the popular Oja-Agbe Market in Moniya, Ibadan. Our store is
+                        easily accessible from the main road and well-known in the community.</p>
+
+                    <h3 style="margin-top: 2rem;"><i class="fas fa-shipping-fast"></i> Delivery Services</h3>
+                    <p>We offer delivery services within Moniya and surrounding areas for bulk purchases. Contact us for
+                        delivery options and charges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <h2>A.R <span>TOLUWANI</span> STORE</h2>
+                    <p>Your trusted partner for quality home essentials since 2015. We provide the best products for
+                        your home and kitchen needs.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Shop No. 430, Oja-Agbe A.K.L.G, Moniya, Ibadan, Oyo State
+                    </p>
+                    <p><i class="fas fa-phone-alt"></i> +234 915 303 0434</p>
+                    <p><i class="fas fa-envelope"></i> Afolabiracheal26@gmail.com</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sat: 8AM-8PM, Sun: 10AM-6PM</p>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026  A.R TOLUWANI STORE. All Rights Reserved.</p>
+                <p>Website created for A.R Toluwani Store - Your one-stop shop for home essentials</p>
+                <p>EMEMZYVISUALS DESIGN</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
